@@ -1,6 +1,6 @@
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=KALU56&data=followers,repositories,stars,commits&theme=viridescent)](https://github.com/KALU56)
 
-<h3 align="center">💻 Let's Code, Build & Have Fun! 🌟</h3>
+<h3 align="center">Let's Code, Build & Have Fun! </h3>
 
 <div align="center" style="margin: 20px 0;">
   <!-- LinkedIn Badge -->
@@ -15,7 +15,7 @@
 </div>
 
 <blockquote align="center" style="font-size: 20px; font-weight: bold; color: #555; border-left: 5px solid #0077B5; padding-left: 12px; margin: 20px auto; font-style: italic; background-color: #f9f9f9; border-radius: 8px; max-width: 700px;">
-🌍 Passionate web developer and aspiring influencer
+Passionate web developer and aspiring influencer
 </blockquote>
 
 
