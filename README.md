@@ -18,9 +18,7 @@
 🌍 Passionate web developer and aspiring influencer
 </blockquote>
 
-<p align="center">
-  Want to know more? Check out my <a href="https://docs.google.com/document/d/1aQjFiVVcPdqQa3qfYs-m-pVn3cNqEfYFo2hBNPZEu9s/edit?tab=t.0" target="_blank">resume</a>!
-</p>
+
 
 ---
 
